@@ -1,0 +1,53 @@
+{
+  "clases": [
+    {
+      "id": "clase-1-cwm",
+      "subjectId": "clientes-web-mobile",
+      "title": "Clase 01 — Introducción a PWAs",
+      "fecha": "2025-03-19",
+      "content": "<p>Definición de PWA, características principales y ejemplos en la industria.</p>"
+    },
+    {
+      "id": "clase-2-cwm",
+      "subjectId": "clientes-web-mobile",
+      "title": "Clase 02 — Diseño adaptativo",
+      "fecha": "2025-03-26",
+      "content": "<p>Conceptos de diseño responsive, media queries y patrón mobile-first.</p>"
+    },
+    {
+      "id": "clase-1-iot",
+      "subjectId": "iot",
+      "title": "Clase 01 — Arquitectura IoT",
+      "fecha": "2025-03-20",
+      "content": "<p>Capas de la arquitectura IoT, gateways, protocolos MQTT y HTTP.</p>"
+    },
+    {
+      "id": "clase-1-pce",
+      "subjectId": "portales-comercio",
+      "title": "Clase 01 — Introducción al E-commerce",
+      "fecha": "2025-03-21",
+      "content": "<p>Conceptos básicos de comercio electrónico, tipos de portales y plataformas populares.</p>"
+    },
+    {
+      "id": "clase-1-ah",
+      "subjectId": "aplicaciones-hibridas",
+      "title": "Clase 01 — Fundamentos de Apps Híbridas",
+      "fecha": "2025-03-22",
+      "content": "<p>Diferencias entre apps nativas, web y híbridas. Herramientas como Ionic y React Native.</p>"
+    },
+    {
+      "id": "clase-1-pf",
+      "subjectId": "proyecto-final",
+      "title": "Clase 01 — Presentación del Proyecto Final",
+      "fecha": "2025-03-23",
+      "content": "<p>Revisión de requisitos, criterios de evaluación y ejemplos de proyectos anteriores.</p>"
+    },
+    {
+      "id": "clase-1-edp",
+      "subjectId": "etica-deontologia",
+      "title": "Clase 01 — Introducción a la Ética Profesional",
+      "fecha": "2025-03-24",
+      "content": "<p>Concepto de ética y deontología profesional, importancia en la práctica laboral.</p>"
+    }
+  ]
+}

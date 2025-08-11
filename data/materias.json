@@ -1,0 +1,41 @@
+{
+  "title": "DWM4AP - Apuntes",
+  "subjects": [
+    {
+      "id": "clientes-web-mobile",
+      "title": "Clientes Web Mobile",
+      "icon": "fa-mobile-screen-button",
+      "description": "Conceptos y prácticas para desarrollar clientes móviles web."
+    },
+    {
+      "id": "iot",
+      "title": "Internet de las Cosas",
+      "icon": "fa-microchip",
+      "description": "Sensores, protocolos y arquitecturas IoT."
+    },
+    {
+      "id": "portales-comercio",
+      "title": "Portales y Comercio Electrónico",
+      "icon": "fa-cart-shopping",
+      "description": "E-commerce: catálogos, pagos y UX para conversión."
+    },
+    {
+      "id": "aplicaciones-hibridas",
+      "title": "Aplicaciones Híbridas",
+      "icon": "fa-code",
+      "description": "Ionic, Capacitor, React Native (conceptos) y empaquetado."
+    },
+    {
+      "id": "proyecto-final",
+      "title": "Proyecto Final",
+      "icon": "fa-folder-open",
+      "description": "Anotaciones y checklist para entregas y presentaciones."
+    },
+    {
+      "id": "etica-deontologia",
+      "title": "Ética y Deontología Profesional",
+      "icon": "fa-balance-scale",
+      "description": "Normas profesionales, privacidad y privacidad por diseño."
+    }
+  ]
+}
